@@ -15,3 +15,4 @@ Capabilities include:
 - analytical method development
 
 Based in the Greater Los Angeles Area.
+LinkedIn: https://linkedin.com/in/canopyanalytical
